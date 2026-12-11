@@ -6,6 +6,9 @@ import { basePath, href, LANG_LABEL, LANG_TAG, LANGS, type Lang } from "@/lib/i1
 
 const ARIA: Record<Lang, string> = { es: "Idioma", en: "Language", zh: "语言" };
 
+/** Páginas que solo existen en español (en los otros idiomas el botón lleva al inicio). */
+const SPANISH_ONLY = ["/privacidad"];
+
 /** Botón ES / EN / 中文: lleva a la misma página en el otro idioma. */
 export default function LangSwitch({ lang }: { lang: Lang }) {
   const base = basePath(usePathname() || "/");
@@ -14,7 +17,7 @@ export default function LangSwitch({ lang }: { lang: Lang }) {
       {LANGS.map((l) => (
         <Link
           key={l}
-          href={href(l, base)}
+          href={l !== "es" && SPANISH_ONLY.includes(base) ? href(l, "/") : href(l, base)}
           aria-current={l === lang ? "true" : undefined}
           className={l === lang ? "on" : ""}
           hrefLang={LANG_TAG[l]}

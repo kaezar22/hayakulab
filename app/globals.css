@@ -782,3 +782,22 @@ button { font: inherit; }
 :lang(zh-Hans) .hk-hero h1 em { font-style: normal; }
 :lang(zh-Hans) .hk-eyebrow, :lang(zh-Hans) .hk-kicker, :lang(zh-Hans) .qd-label, :lang(zh-Hans) .geo-table th { letter-spacing: 0.06em; }
 :lang(zh-Hans) body { line-height: 1.75; }
+
+/* ---------- Páginas legales (/privacidad) ---------- */
+.hk-legal-page { background: var(--paper); }
+.hk-legal-hero { padding: 3.2rem 0 3rem; }
+.hk-legal-hero h1 { font-size: clamp(1.9rem, 4vw, 2.8rem); font-weight: 700; max-width: 820px; }
+.hk-legal-hero .hk-lead { margin-top: 0.9rem; font-size: 1rem; }
+.hk-legal { max-width: 820px; margin: 2.5rem auto 4.5rem; background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 2.6rem 2.8rem; box-shadow: 0 20px 50px -34px rgba(21, 14, 72, 0.3); }
+.hk-legal h2 { font-size: 1.3rem; font-weight: 700; margin: 2.2rem 0 0.8rem; }
+.hk-legal p { color: #34325a; margin: 0 0 0.9rem; }
+.hk-legal ul { margin: 0 0 0.9rem; padding: 0; list-style: none; }
+.hk-legal li { position: relative; padding: 0.35rem 0 0.35rem 1.5rem; color: #34325a; }
+.hk-legal li::before { content: ""; position: absolute; left: 0; top: 1.02em; width: 9px; height: 3px; border-radius: 3px; background: var(--cyan-500); }
+.hk-legal a { color: var(--navy-700); text-decoration: underline; text-underline-offset: 3px; word-break: break-word; }
+.hk-footer-legal a { color: inherit; text-decoration: none; }
+.hk-footer-legal a:hover { color: #fff; text-decoration: underline; }
+@media (max-width: 640px) {
+  .hk-legal { width: auto; margin: 1.5rem 16px 3rem; padding: 1.6rem 1.2rem; border-radius: 16px; }
+  .hk-legal-hero { padding: 2.2rem 0 2.2rem; }
+}

@@ -15,6 +15,7 @@ const T = {
     demoLinks: [["/demos/pedidos-qr", "Pedidos por QR"], ["/demos/pedidos", "Pedidos B2B"], ["/demos/qr-eventos", "QR Eventos"], ["/demos/enriquecimiento", "Enriquecimiento de datos"]],
     city: "Bogotá, Colombia",
     fast: "“rápido”",
+    privacy: "Política de privacidad",
   },
   en: {
     home: "home",
@@ -27,6 +28,7 @@ const T = {
     demoLinks: [["/demos/pedidos-qr", "QR ordering"], ["/demos/pedidos", "B2B ordering"], ["/demos/qr-eventos", "QR Events"], ["/demos/enriquecimiento", "Data enrichment"]],
     city: "Bogotá, Colombia",
     fast: "“fast”",
+    privacy: "Privacy policy (Spanish)",
   },
   zh: {
     home: "首页",
@@ -39,6 +41,7 @@ const T = {
     demoLinks: [["/demos/pedidos-qr", "扫码点单"], ["/demos/pedidos", "B2B 订货"], ["/demos/qr-eventos", "活动二维码"], ["/demos/enriquecimiento", "数据增强"]],
     city: "哥伦比亚 · 波哥大",
     fast: "“快”",
+    privacy: "隐私政策（西班牙语）",
   },
 } as const;
 
@@ -113,7 +116,10 @@ export function Footer({ lang = "es" }: { lang?: Lang }) {
       </div>
       <div className="hk-container hk-footer-legal">
         <span>
-          © {new Date().getFullYear()} {BRAND} · {t.city}
+          © {new Date().getFullYear()} {BRAND} · {t.city} ·{" "}
+          <Link href="/privacidad" hrefLang="es">
+            {t.privacy}
+          </Link>
         </span>
         <span lang="ja">
           早く — <span lang={lang}>{t.fast}</span>

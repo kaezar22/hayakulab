@@ -6,11 +6,14 @@ const PATHS = ["/", "/demos/pedidos-qr", "/demos/pedidos", "/demos/qr-eventos", 
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const url = (p: string) => `${SITE_URL}${p === "/" ? "" : p}`;
-  return PATHS.flatMap((p) =>
+  const pages: MetadataRoute.Sitemap = PATHS.flatMap((p) =>
     LANGS.map((lang) => ({
       url: url(href(lang, p)),
       lastModified: new Date(),
       alternates: { languages: Object.fromEntries(LANGS.map((l) => [LANG_TAG[l], url(href(l, p))])) },
     })),
   );
+  // Solo en español.
+  pages.push({ url: url("/privacidad"), lastModified: new Date("2026-12-11") });
+  return pages;
 }

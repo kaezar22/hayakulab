@@ -26,6 +26,10 @@ Stack: Next.js 16 (App Router), React 19, TypeScript. Sin base de datos: las dem
 | Datos de la demo B2B | `data/demo/lacteos.json` |
 | Logo, favicon, imagen para redes | `public/logo-mark*.png`, `app/icon.png`, `app/opengraph-image.jpg` |
 
+## Política de privacidad
+
+`/privacidad` (`app/(es)/privacidad/page.tsx`) es la política de privacidad de Hayaku Asistente (asistente por WhatsApp). Es pública e indexable, solo en español, y está enlazada en el pie de página de los tres idiomas. Es la URL que se registra en Google Cloud y en Meta.
+
 ## Idiomas
 
 - Español vive en `app/(es)/` y se sirve en la raíz; inglés en `app/(en)/en/` (bajo `/en`) y chino en `app/(zh)/zh/` (bajo `/zh`). Cada idioma tiene su propio layout raíz (para que `<html lang>` sea correcto).
