@@ -26,6 +26,10 @@ Stack: Next.js 16 (App Router), React 19, TypeScript. Sin base de datos: las dem
 | Datos de la demo B2B | `data/demo/lacteos.json` |
 | Logo, favicon, imagen para redes | `public/logo-mark*.png`, `app/icon.png`, `app/opengraph-image.jpg` |
 
+## Hayaku Asistente
+
+La sección del producto (asistente personal por WhatsApp) está en `components/AsistenteSection.tsx`, con sus textos en los tres idiomas (el español es el oficial). Aparece en el inicio después de Servicios (`/#asistente`) y en el menú. El botón "Agenda una demo" abre un correo con el asunto ya escrito.
+
 ## Política de privacidad
 
 `/privacidad` (`app/(es)/privacidad/page.tsx`) es la política de privacidad de Hayaku Asistente (asistente por WhatsApp). Es pública e indexable, solo en español, y está enlazada en el pie de página de los tres idiomas. Es la URL que se registra en Google Cloud y en Meta.

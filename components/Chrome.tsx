@@ -6,7 +6,7 @@ import { BRAND, EMAIL, LINKEDIN, bookingHref, whatsappHref } from "@/lib/site";
 const T = {
   es: {
     home: "inicio",
-    nav: [["servicios", "Servicios"], ["demos", "Demos"], ["clientes", "Clientes"], ["proceso", "Cómo trabajamos"]],
+    nav: [["servicios", "Servicios"], ["asistente", "Asistente"], ["demos", "Demos"], ["clientes", "Clientes"], ["proceso", "Cómo trabajamos"]],
     navLabel: "Principal",
     cta: "Diagnóstico gratis",
     tagline: "Automatización con IA para pymes. Procesos que funcionan solos, más rápido.",
@@ -19,7 +19,7 @@ const T = {
   },
   en: {
     home: "home",
-    nav: [["servicios", "Services"], ["demos", "Demos"], ["clientes", "Clients"], ["proceso", "How we work"]],
+    nav: [["servicios", "Services"], ["asistente", "Assistant"], ["demos", "Demos"], ["clientes", "Clients"], ["proceso", "How we work"]],
     navLabel: "Main",
     cta: "Free assessment",
     tagline: "AI automation for small and mid-sized businesses. Processes that run themselves, faster.",
@@ -32,7 +32,7 @@ const T = {
   },
   zh: {
     home: "首页",
-    nav: [["servicios", "服务"], ["demos", "演示"], ["clientes", "客户"], ["proceso", "合作流程"]],
+    nav: [["servicios", "服务"], ["asistente", "助手"], ["demos", "演示"], ["clientes", "客户"], ["proceso", "合作流程"]],
     navLabel: "主导航",
     cta: "免费评估",
     tagline: "面向中小企业的 AI 自动化。让流程自己运转，更快。",

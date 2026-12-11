@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Footer, Header } from "@/components/Chrome";
+import AsistenteSection from "@/components/AsistenteSection";
 import OpenChatButton from "@/components/OpenChatButton";
 import { href, type Lang } from "@/lib/i18n";
 import { EMAIL, TESTIMONIALS, bookingHref, whatsappHref } from "@/lib/site";
@@ -404,6 +405,9 @@ export default function Home({ lang }: { lang: Lang }) {
             </div>
           </div>
         </section>
+
+        {/* ---------- Producto: Hayaku Asistente ---------- */}
+        <AsistenteSection lang={lang} />
 
         {/* ---------- Demos ---------- */}
         <section className="hk-section" id="demos">

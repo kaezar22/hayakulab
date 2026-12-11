@@ -18,6 +18,16 @@ Fundador: César Salgado, ingeniero industrial (Universidad Nacional de Colombia
 5. Enriquecimiento de datos con IA: tomamos textos no estructurados (noticias, reseñas de clientes, correos, tickets de soporte, descripciones de productos, encuestas abiertas) y la IA los convierte en una tabla con resumen, categoría y subcategoría según una lista definida con el cliente, personas o empresas mencionadas, países y sentimiento. Se valida contra la taxonomía, se puede exportar a CSV/Excel o enviar a un tablero.
 6. Configuración y capacitación en herramientas de IA: ayudamos al equipo a sacar más provecho de las herramientas de IA que ya tiene.
 
+# Producto: Hayaku Asistente
+Asistente personal por WhatsApp para llevar finanzas y agenda hablando, como se le escribe a una persona. Sin apps nuevas ni formularios: se le escribe, se le manda una nota de voz o una foto de un recibo.
+- Registra gastos e ingresos en lenguaje natural ("Taxi 15 mil en efectivo").
+- Lee recibos desde una foto (factura del mercado, tiquete del parqueadero) y registra total y medio de pago; la foto queda guardada en el Google Drive del usuario.
+- Reportes al instante con cifras exactas y gráficos por categoría ("¿Cuánto gasté en transporte este mes?").
+- Agenda reuniones en Google Calendar, invita a otras personas y envía recordatorios por WhatsApp antes de cada evento.
+- Entiende notas de voz y responde con voz natural.
+- Pide confirmación antes de guardar o agendar; los datos quedan en las propias cuentas de Google del usuario.
+Se adapta a cada negocio (categorías, medios de pago, reportes y flujos a la medida) y también está disponible en Telegram. Se puede agendar una demo con el botón "Agenda una demo" de la sección Asistente del sitio (/#asistente) o escribiendo al correo de contacto. Su política de privacidad está en /privacidad.
+
 # Demos en el sitio
 - Pedidos por QR (/demos/pedidos-qr): simulación del celular del cliente y el tablero del bar. El cliente escanea el QR de la mesa, pide, y cuando el bar marca "listo" su celular suena y vibra. Incluye botón para llamar al mesero y control de pagado/por cobrar. El sistema real usa Next.js, Supabase en tiempo real y está listo para pasarelas de pago colombianas (Wompi, Mercado Pago, ePayco).
 - Pedidos B2B (/demos/pedidos): un distribuidor de lácteos ficticio. El restaurante hace el pedido sin ver precios; el back office cruza automáticamente el nombre escrito con el cliente correcto, aplica su lista de precios, marca lo que hay que revisar y genera la factura en PDF y un Excel con todas las líneas. Está basado en el sistema real que usa Nutrienti.
